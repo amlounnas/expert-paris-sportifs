@@ -105,19 +105,20 @@
       "stake": 20.02,
       "prob": 0.466610415308356,
       "ev": 1.1105327884338871,
-      "status": "pending",
-      "result": null,
-      "profit": null
+      "status": "lost",
+      "result": "1-3",
+      "profit": -20.02,
+      "clv": 0.0
     }
   ],
   "stats": {
     "total": 5,
     "won": 3,
-    "lost": 1,
-    "pending": 1,
-    "profit": 84.81,
-    "staked": 127.53,
-    "roi": 66.5,
-    "avg_clv": -0.7
+    "lost": 2,
+    "pending": 0,
+    "profit": 64.79,
+    "staked": 147.55,
+    "roi": 43.9,
+    "avg_clv": -0.56
   }
 }
